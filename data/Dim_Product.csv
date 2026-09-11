@@ -1,0 +1,43 @@
+ProductKey,ProductID,ProductName,Category,SubCategory,UnitPrice,UnitCost
+1,PROD-001,Enterprise ThinkPad Laptop,Technology,Laptops & Desktops,85000.0,62000.0
+2,PROD-002,Enterprise ThinkPad Laptop (Model-B),Technology,Laptops & Desktops,97750.0,71300.0
+3,PROD-003,Enterprise ThinkPad Laptop (Model-C),Technology,Laptops & Desktops,110500.0,80600.0
+4,PROD-004,UltraBook Pro 14,Technology,Laptops & Desktops,115000.0,84000.0
+5,PROD-005,UltraBook Pro 14 (Model-B),Technology,Laptops & Desktops,132250.0,96600.0
+6,PROD-006,UltraBook Pro 14 (Model-C),Technology,Laptops & Desktops,149500.0,109200.0
+7,PROD-007,Wireless Ergonomic Mouse,Technology,Accessories,1800.0,950.0
+8,PROD-008,Wireless Ergonomic Mouse (Model-B),Technology,Accessories,2070.0,1092.5
+9,PROD-009,Wireless Ergonomic Mouse (Model-C),Technology,Accessories,2340.0,1235.0
+10,PROD-010,Mechanical Gaming Keyboard,Technology,Accessories,4500.0,2400.0
+11,PROD-011,Mechanical Gaming Keyboard (Model-B),Technology,Accessories,5175.0,2760.0
+12,PROD-012,Mechanical Gaming Keyboard (Model-C),Technology,Accessories,5850.0,3120.0
+13,PROD-013,4K Ultra HD Monitor 27-inch,Technology,Displays,28000.0,19500.0
+14,PROD-014,4K Ultra HD Monitor 27-inch (Model-B),Technology,Displays,32200.0,22425.0
+15,PROD-015,4K Ultra HD Monitor 27-inch (Model-C),Technology,Displays,36400.0,25350.0
+16,PROD-016,Noise-Cancelling Headphones,Technology,Audio,14500.0,9800.0
+17,PROD-017,Noise-Cancelling Headphones (Model-B),Technology,Audio,16675.0,11270.0
+18,PROD-018,Noise-Cancelling Headphones (Model-C),Technology,Audio,18850.0,12740.0
+19,PROD-019,Ergonomic Mesh Chair,Furniture,Office Chairs,12500.0,7500.0
+20,PROD-020,Ergonomic Mesh Chair (Model-B),Furniture,Office Chairs,14375.0,8625.0
+21,PROD-021,Ergonomic Mesh Chair (Model-C),Furniture,Office Chairs,16250.0,9750.0
+22,PROD-022,Motorized Standing Desk,Furniture,Office Desks,32000.0,21000.0
+23,PROD-023,Motorized Standing Desk (Model-B),Furniture,Office Desks,36800.0,24150.0
+24,PROD-024,Motorized Standing Desk (Model-C),Furniture,Office Desks,41600.0,27300.0
+25,PROD-025,Steel 3-Drawer File Cabinet,Furniture,Storage,8500.0,5200.0
+26,PROD-026,Steel 3-Drawer File Cabinet (Model-B),Furniture,Storage,9775.0,5980.0
+27,PROD-027,Steel 3-Drawer File Cabinet (Model-C),Furniture,Storage,11050.0,6760.0
+28,PROD-028,Executive Wooden Bookshelf,Furniture,Bookcases,16000.0,9500.0
+29,PROD-029,Executive Wooden Bookshelf (Model-B),Furniture,Bookcases,18400.0,10925.0
+30,PROD-030,Executive Wooden Bookshelf (Model-C),Furniture,Bookcases,20800.0,12350.0
+31,PROD-031,Premium Multipurpose A4 Paper,Office Supplies,Paper Products,350.0,210.0
+32,PROD-032,Premium Multipurpose A4 Paper (Model-B),Office Supplies,Paper Products,402.5,241.5
+33,PROD-033,Premium Multipurpose A4 Paper (Model-C),Office Supplies,Paper Products,455.0,273.0
+34,PROD-034,Heavy-Duty Ring Binder Box,Office Supplies,Storage & Binders,450.0,260.0
+35,PROD-035,Heavy-Duty Ring Binder Box (Model-B),Office Supplies,Storage & Binders,517.5,299.0
+36,PROD-036,Heavy-Duty Ring Binder Box (Model-C),Office Supplies,Storage & Binders,585.0,338.0
+37,PROD-037,Gel Pen Luxury Executive Set,Office Supplies,Stationery,850.0,420.0
+38,PROD-038,Gel Pen Luxury Executive Set (Model-B),Office Supplies,Stationery,977.5,483.0
+39,PROD-039,Gel Pen Luxury Executive Set (Model-C),Office Supplies,Stationery,1105.0,546.0
+40,PROD-040,Desk Organizer Acrylic Tray,Office Supplies,Organization,1200.0,680.0
+41,PROD-041,Desk Organizer Acrylic Tray (Model-B),Office Supplies,Organization,1380.0,782.0
+42,PROD-042,Desk Organizer Acrylic Tray (Model-C),Office Supplies,Organization,1560.0,884.0

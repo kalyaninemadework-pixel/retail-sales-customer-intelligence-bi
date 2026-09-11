@@ -1,0 +1,16 @@
+StoreKey,StoreID,StoreName,Region,City,StoreType,StoreManager
+1,STORE-01,Phoenix Marketcity Store,West,Pune,Flagship Superstore,Sanjay Rao
+2,STORE-02,Inorbit Mall Store,West,Mumbai,Express Hub,Meera Kulkarni
+3,STORE-03,Koramangala Tech Store,South,Bengaluru,Flagship Superstore,Arun Nair
+4,STORE-04,HITEC City Experience Center,South,Hyderabad,Express Hub,Divya Reddy
+5,STORE-05,Express Avenue Store,South,Chennai,Standard Store,Karthik Sundaram
+6,STORE-06,Select Citywalk Store,North,Delhi,Flagship Superstore,Rajesh Khanna
+7,STORE-07,Elante Mall Store,North,Chandigarh,Standard Store,Simran Kaur
+8,STORE-08,World Trade Park Store,North,Jaipur,Standard Store,Amit Chauhan
+9,STORE-09,South City Mall Store,East,Kolkata,Flagship Superstore,Subhashish Roy
+10,STORE-10,Esplanade One Store,East,Bhubaneswar,Standard Store,Manoj Mohanty
+11,STORE-11,Treasure Island Store,Central,Indore,Express Hub,Sunil Malviya
+12,STORE-12,DB City Mall Store,Central,Bhopal,Standard Store,Anil Saxena
+13,STORE-13,Empress Mall Store,Central,Nagpur,Standard Store,Pravin Patil
+14,STORE-14,Alpha One Store,West,Ahmedabad,Flagship Superstore,Hiren Patel
+15,STORE-15,Amanora Town Centre,West,Pune,Express Hub,Kavita Nemade
